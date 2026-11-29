@@ -21,6 +21,10 @@
 
 - [-Training-Analytics-Dashboard](https://github.com/tasneem9090/-Training-Analytics-Dashboard) - A data analytics dashboard built with Google BigQuery and Power BI to analyze training metrics and demographics.
 - [NYC-Taxi-Analytics](https://github.com/tasneem9090/NYC-Taxi-Analytics) - An end-to-end data analysis project and interactive Power BI dashboard exploring NYC taxi trips, zones, and trends using SQL and Power BI.
+
+## GitHub Stats
+![Tasneem's GitHub stats](https://github-stats-extended.vercel.app/api?username=tasneem9090&show_icons=true&title_color=4A148C&icon_color=4A148C&border_color=4A148C&bg_color=ffffff)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=tasneem9090&layout=compact&title_color=4A148C&icon_color=4A148C&border_color=4A148C&bg_color=ffffff)
 ## Skills & Tools
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
